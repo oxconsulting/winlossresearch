@@ -37,6 +37,5 @@ If your next program splits interviews fifty-fifty because that feels balanced, 
 
 - [Win/Loss Research Methodology](/topics/win-loss-research-methodology/)
 - [One Buyer's Story Is an Anecdote. Twenty Is a Pattern](/perspectives/anecdote-vs-pattern-interview-count/)
-- [Every Deal Involves Three Relationships. Your Team Has Visibility Into One](/perspectives/three-relationships-win-loss/)
 - [What is the right ratio of win interviews to loss interviews?](/faq/what-is-the-right-ratio-of-win-to-loss-interviews/)
 - [How many win/loss interviews do you need?](/faq/how-many-win-loss-interviews/)
